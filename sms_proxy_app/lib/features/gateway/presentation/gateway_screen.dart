@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import '../../license/presentation/license_admin_controller.dart';
 import '../../license/presentation/license_admin_screen.dart';
-import '../data/sms_message_model.dart';
 import 'gateway_controller.dart';
 
 class GatewayScreen extends GetView<GatewayController> {
